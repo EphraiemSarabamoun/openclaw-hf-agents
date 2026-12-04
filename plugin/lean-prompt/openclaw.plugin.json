@@ -1,0 +1,11 @@
+{
+  "id": "lean-prompt",
+  "name": "Lean prompt",
+  "description": "Replaces the agent system prompt with a short one for small local models.",
+  "activation": { "onStartup": true },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": { "systemPrompt": { "type": "string" } }
+  }
+}

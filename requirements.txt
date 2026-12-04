@@ -1,0 +1,6 @@
+# Python packages for server.py, the small local model server.
+# The lower bounds are the versions this repository was tested with.
+# transformers needs to be this recent to know every architecture in the menu.
+torch>=2.12
+transformers>=5.23
+peft>=0.22

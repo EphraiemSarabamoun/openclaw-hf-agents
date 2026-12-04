@@ -1,0 +1,10 @@
+{
+  "name": "openclaw-hf-agents",
+  "version": "1.0.0",
+  "description": "Chat with Hugging Face models as local OpenClaw agents.",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "openclaw": "2026.12.2"
+  }
+}
